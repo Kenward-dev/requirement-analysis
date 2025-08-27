@@ -1,0 +1,98 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- System boundary -->
+  <rect x="150" y="80" width="500" height="400" fill="none" stroke="#2c3e50" stroke-width="3" rx="10"/>
+  <text x="400" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2c3e50">Booking Management System</text>
+  
+  <!-- Actors (simplified as rectangles with labels) -->
+  <!-- Customer -->
+  <rect x="20" y="150" width="80" height="40" fill="#3498db" stroke="#2980b9" stroke-width="2" rx="5"/>
+  <text x="60" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white">Customer</text>
+  
+  <!-- Administrator -->
+  <rect x="20" y="320" width="80" height="40" fill="#e74c3c" stroke="#c0392b" stroke-width="2" rx="5"/>
+  <text x="60" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white">Administrator</text>
+  
+  <!-- Payment Gateway -->
+  <rect x="700" y="200" width="80" height="40" fill="#9b59b6" stroke="#8e44ad" stroke-width="2" rx="5"/>
+  <text x="740" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">Payment</text>
+  <text x="740" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">Gateway</text>
+  
+  <!-- Email System -->
+  <rect x="700" y="350" width="80" height="40" fill="#f39c12" stroke="#e67e22" stroke-width="2" rx="5"/>
+  <text x="740" y="370" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">Email</text>
+  <text x="740" y="385" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">System</text>
+  
+  <!-- Use Cases - Customer (Blue) -->
+  <ellipse cx="250" cy="120" rx="70" ry="25" fill="#ecf0f1" stroke="#3498db" stroke-width="2"/>
+  <text x="250" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Register Account</text>
+  
+  <ellipse cx="400" cy="120" rx="50" ry="25" fill="#ecf0f1" stroke="#3498db" stroke-width="2"/>
+  <text x="400" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Login</text>
+  
+  <ellipse cx="250" cy="180" rx="70" ry="25" fill="#ecf0f1" stroke="#3498db" stroke-width="2"/>
+  <text x="250" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Search Availability</text>
+  
+  <ellipse cx="400" cy="180" rx="60" ry="25" fill="#ecf0f1" stroke="#3498db" stroke-width="2"/>
+  <text x="400" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Make Booking</text>
+  
+  <ellipse cx="550" cy="180" rx="60" ry="25" fill="#ecf0f1" stroke="#3498db" stroke-width="2"/>
+  <text x="550" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Make Payment</text>
+  
+  <ellipse cx="250" cy="240" rx="60" ry="25" fill="#ecf0f1" stroke="#3498db" stroke-width="2"/>
+  <text x="250" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Cancel Booking</text>
+  
+  <ellipse cx="400" cy="240" rx="70" ry="25" fill="#ecf0f1" stroke="#3498db" stroke-width="2"/>
+  <text x="400" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold">View Booking History</text>
+  
+  <!-- Use Cases - Admin (Red) -->
+  <ellipse cx="250" cy="340" rx="70" ry="25" fill="#ecf0f1" stroke="#e74c3c" stroke-width="2"/>
+  <text x="250" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Manage Services</text>
+  
+  <ellipse cx="400" cy="340" rx="60" ry="25" fill="#ecf0f1" stroke="#e74c3c" stroke-width="2"/>
+  <text x="400" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Set Availability</text>
+  
+  <ellipse cx="550" cy="340" rx="60" ry="25" fill="#ecf0f1" stroke="#e74c3c" stroke-width="2"/>
+  <text x="550" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold">View Reports</text>
+  
+  <ellipse cx="320" cy="400" rx="80" ry="25" fill="#ecf0f1" stroke="#e74c3c" stroke-width="2"/>
+  <text x="320" y="405" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Manage User Accounts</text>
+  
+  <!-- System Use Cases -->
+  <ellipse cx="550" cy="270" rx="70" ry="25" fill="#ecf0f1" stroke="#27ae60" stroke-width="2"/>
+  <text x="550" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Send Notifications</text>
+  
+  <!-- Relationships (Clean lines) -->
+  <!-- Customer to Customer Use Cases -->
+  <line x1="100" y1="170" x2="180" y2="120" stroke="#3498db" stroke-width="2"/>
+  <line x1="100" y1="170" x2="350" y2="120" stroke="#3498db" stroke-width="2"/>
+  <line x1="100" y1="170" x2="180" y2="180" stroke="#3498db" stroke-width="2"/>
+  <line x1="100" y1="170" x2="340" y2="180" stroke="#3498db" stroke-width="2"/>
+  <line x1="100" y1="170" x2="190" y2="240" stroke="#3498db" stroke-width="2"/>
+  <line x1="100" y1="170" x2="330" y2="240" stroke="#3498db" stroke-width="2"/>
+  
+  <!-- Administrator to Admin Use Cases -->
+  <line x1="100" y1="340" x2="180" y2="340" stroke="#e74c3c" stroke-width="2"/>
+  <line x1="100" y1="340" x2="340" y2="340" stroke="#e74c3c" stroke-width="2"/>
+  <line x1="100" y1="340" x2="490" y2="340" stroke="#e74c3c" stroke-width="2"/>
+  <line x1="100" y1="340" x2="240" y2="400" stroke="#e74c3c" stroke-width="2"/>
+  
+  <!-- External System Relationships -->
+  <line x1="610" y1="180" x2="700" y2="220" stroke="#9b59b6" stroke-width="2"/>
+  <line x1="620" y1="270" x2="700" y2="370" stroke="#f39c12" stroke-width="2"/>
+  
+  <!-- Legend -->
+  <rect x="50" y="520" width="700" height="60" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1" rx="5"/>
+  <text x="400" y="540" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2c3e50">Legend</text>
+  
+  <line x1="80" y1="555" x2="120" y2="555" stroke="#3498db" stroke-width="2"/>
+  <text x="130" y="560" font-family="Arial, sans-serif" font-size="11" fill="#2c3e50">Customer Functions</text>
+  
+  <line x1="270" y1="555" x2="310" y2="555" stroke="#e74c3c" stroke-width="2"/>
+  <text x="320" y="560" font-family="Arial, sans-serif" font-size="11" fill="#2c3e50">Admin Functions</text>
+  
+  <line x1="460" y1="555" x2="500" y2="555" stroke="#27ae60" stroke-width="2"/>
+  <text x="510" y="560" font-family="Arial, sans-serif" font-size="11" fill="#2c3e50">System Functions</text>
+  
+  <line x1="620" y1="555" x2="660" y2="555" stroke="#9b59b6" stroke-width="2"/>
+  <text x="670" y="560" font-family="Arial, sans-serif" font-size="11" fill="#2c3e50">External Systems</text>
+</svg>
